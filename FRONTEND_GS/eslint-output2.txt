@@ -1,0 +1,6 @@
+
+C:\Users\20200\OneDrive\Documentos\GENERACION-DE-SOFTWARE\FRONTEND_GS\src\pages\panels\PanelDocenteEditor.tsx
+  59:16  error  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 1 problem (1 error, 0 warnings)
+

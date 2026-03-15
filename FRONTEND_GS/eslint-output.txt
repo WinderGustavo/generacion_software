@@ -1,0 +1,8 @@
+
+C:\Users\20200\OneDrive\Documentos\GENERACION-DE-SOFTWARE\FRONTEND_GS\src\pages\panels\PanelEstudiante.tsx
+  1:1  error  `react` import should occur after import of `lucide-react`     import/order
+  4:1  error  There should be at least one empty line between import groups  import/order
+
+✖ 2 problems (2 errors, 0 warnings)
+  2 errors and 0 warnings potentially fixable with the `--fix` option.
+

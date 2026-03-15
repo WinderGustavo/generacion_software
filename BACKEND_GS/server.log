@@ -1,0 +1,15 @@
+
+> backendgn@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/index.ts
+
+[INFO] 19:24:58 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+🟢 Conexión a MongoDB exitosa
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\Users\20200\OneDrive\Documentos\GENERACION-DE-SOFTWARE\BACKEND_GS\node_modules\express\lib\application.js:635:24)
+    at C:\Users\20200\OneDrive\Documentos\GENERACION-DE-SOFTWARE\BACKEND_GS\src\index.ts:10:7
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+[ERROR] 19:25:01 Error: listen EADDRINUSE: address already in use :::3000
+Terminated
